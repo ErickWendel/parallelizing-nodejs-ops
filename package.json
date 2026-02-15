@@ -20,6 +20,7 @@
     "@faker-js/faker": "^8.4.1"
   },
   "dependencies": {
+    "@wendelmax/tasklets": "^2.2.0",
     "cli-progress": "^3.12.0",
     "draftlog": "^1.0.13",
     "mongodb": "^6.5.0",
